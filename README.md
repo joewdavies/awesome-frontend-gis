@@ -170,6 +170,7 @@ Restful APIs for consuming geospatial data on the fly:
 - [bng2latlong](https://www.getthedata.com/bng2latlong) - Converts British National Grid to latitude and longitude.
 - [breezometer](https://docs.breezometer.com/api-documentation/introduction/) - Air Quality, Weather, Pollen, and Environmental data.
 - [Country State City API](https://countrystatecity.in/) - Database of city, state, and country data.
+- [Firecrawl Alexandria geospatial data](https://alexandria.firecrawl.dev/benchmarks/geospatial) - Query ArcGIS public GIS layers, OpenAddresses, FEMA / ORNL USA Structures and other geospatial sources with one Firecrawl API key, over the API, MCP or CLI.
 - [Geoapify](https://apidocs.geoapify.com/) - Geospatial services such as maps, geocoding, and routing.
 - [Geocode.xyz](https://geocode.xyz/) - Reverse geocoding, forward geocoding, and geoparsing API.
 - [geonames](http://www.geonames.org/export/web-services.html) - Supports placename lookup and reverse geocoding.
