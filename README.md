@@ -136,6 +136,7 @@ A collection of geospatial open data sources:
 Data available for download:
 
 - [ArcGIS Hub](https://hub.arcgis.com/) - Over 380,000 open datasets.
+- [Audiala Places](https://github.com/audiala/open-data) - Curated CC BY 4.0 dataset of 33,289 Wikidata-linked cultural POIs across 93 countries and 11 languages in GeoJSON and CSV. ![GitHub stars](https://img.shields.io/github/stars/audiala/open-data?style=social)
 - [Copernicus global DEM](https://ec.europa.eu/eurostat/web/gisco/geodata/digital-elevation-model/copernicus#Elevation) - Global elevation tiles.
 - [Copernicus open access hub](https://www.copernicus.eu/en/access-data/conventional-data-access-hubs) - Copernicus satellite imagery download.
 - [ETOPO1](https://www.ngdc.noaa.gov/mgg) - 1 arc-minute global relief model of Earth's surface.
