@@ -281,6 +281,7 @@ Plug-and-play geospatial web apps:
 - [GeoJSONLint](https://geojsonlint.com/) - Use this site to validate and view your GeoJSON.
 - [GeoLibre](https://github.com/opengeos/GeoLibre) - A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data across desktop and web environments, with a responsive layout for mobile screens. ![GitHub stars](https://img.shields.io/github/stars/opengeos/GeoLibre?style=social)
 - [geotiff.io](http://app.geotiff.io/) - Provides quick access to easy-to-use raster processing.
+- [GisBuilder](https://github.com/ignaciofagian/gisbuilder) - Self-hostable builder for MapLibre GL JS web GIS apps: a config-driven viewer with widgets, a visual builder, and a converter for ArcGIS Web AppBuilder apps. ![GitHub stars](https://img.shields.io/github/stars/ignaciofagian/gisbuilder?style=social)
 - [gpx studio](https://github.com/gpxstudio/gpx.studio) - Online tool for GPX editing.
 - [iD](https://github.com/openstreetmap/iD) - The OpenStreetMap web map editor. ![GitHub stars](https://img.shields.io/github/stars/openstreetmap/iD?style=social)
 - [IMAGE](https://gisco-services.ec.europa.eu/image/) - Tool for generating thematic maps.
