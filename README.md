@@ -196,6 +196,7 @@ Restful APIs for consuming geospatial data on the fly:
 - [USGS earthquake data](https://earthquake.usgs.gov/fdsnws/event/1/) - Search earthquake data by various parameters.
 - [what3words](https://developer.what3words.com/public-api) - Converts 3-word addresses to coordinates.
 - [ZipCheckup API](https://github.com/artakulov/us-water-quality-data) - Free REST API for US ZIP-level environmental safety data: water quality, air quality, PFAS, radon, lead, flood risk. ![GitHub stars](https://img.shields.io/github/stars/artakulov/us-water-quality-data?style=social)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 ### Collections 
 Compilations and repositories of open geospatial datasets:
