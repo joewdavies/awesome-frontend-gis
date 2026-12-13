@@ -261,6 +261,7 @@ A compilation of interesting web maps:
 - [OpenHistoricalMap](https://www.openhistoricalmap.org/) - Collaborative time-slider map of the world's historical features, built on the OpenStreetMap stack.
 - [OpenRailwayMap](https://openrailwaymap.org/) - Worldwide railway infrastructure from OpenStreetMap, including tracks, signals and speeds.
 - [Our World in Data population explorer](https://ourworldindata.org/explorers/population-and-demography) - Interactive maps and charts of global population and demography.
+- [Pastlas](https://pastlas.com/) - Interactive historical world atlas built with MapLibre GL JS combining year-by-year Cliopatria borders, OpenHistoricalMap overlay, trade routes, and Wikidata ruler/event timelines.
 - [Planetary Atlas](https://planetatlas.org) - Zoomable maps of 14 worlds built from open NASA, USGS, ESA and JAXA imagery, with the IAU nomenclature and 69 surface mission landing sites.
 - [Radio Garden](https://radio.garden/) - 3D Globe Radio Tuner.
 - [ShadeMap](https://shademap.app/) - Every mountain, building and tree shadow in the world simulated for any date and time.
