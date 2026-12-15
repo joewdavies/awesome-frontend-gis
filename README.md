@@ -175,6 +175,7 @@ Restful APIs for consuming geospatial data on the fly:
 - [geonames](http://www.geonames.org/export/web-services.html) - Supports placename lookup and reverse geocoding.
 - [GISCO data distribution API](https://gisco-services.ec.europa.eu/distribution/v2/) - European Commission data source for administrative regions and boundaries.
 - [GraphHopper Route Optimization API](https://www.graphhopper.com/route-optimization/) - Solves various vehicle routing problems.
+- [Mapricot](https://mapricot.com/) - Vector map tiles, geocoding, places, routing, isochrones, and IP geolocation from OpenStreetMap and other open data.
 - [movebank-api](https://github.com/movebank/movebank-api-doc) - Platform for animal tracking data. ![GitHub stars](https://img.shields.io/github/stars/movebank/movebank-api-doc?style=social)
 - [OpenAQ](https://openaq.org/) - Largest open-source air quality data platform.
 - [OpenCage](https://opencagedata.com/api) - Forward and reverse geocoding API using open data.
