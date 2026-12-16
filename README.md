@@ -275,6 +275,7 @@ Plug-and-play geospatial web apps:
 
 - [bboxFinder](http://bboxfinder.com/) - Helper page for finding bbox values from a map.
 - [city roads](https://anvaka.github.io/city-roads/) - Render every single road in any city at once. ![GitHub stars](https://img.shields.io/github/stars/anvaka/city-roads?style=social)
+- [Country Size Comparison](https://playsizecomparison.com/country-size-comparison-game) - Compare 84 countries side by side on equal-area Lambert projections to explore Mercator map distortion in the browser.
 - [Datawrapper](https://github.com/datawrapper/datawrapper) - Create charts, maps, and tables.
 - [Fantasy Map Generator](https://github.com/Azgaar/Fantasy-Map-Generator) - Free web application for creating and editing fantasy maps. ![GitHub stars](https://img.shields.io/github/stars/Azgaar/Fantasy-Map-Generator?style=social)
 - [geojson.io](https://geojson.io/) - A quick, simple tool for creating, viewing, and sharing spatial data.
