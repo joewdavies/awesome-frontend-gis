@@ -148,6 +148,7 @@ Data available for download:
 - [Global power plant database](https://datasets.wri.org/dataset/globalpowerplantdatabase) - Open source database of power plants.
 - [Healthcare Services in Europe](https://ec.europa.eu/eurostat/web/gisco/geodata/basic-services#Healthcare) - Locations of healthcare services in Europe.
 - [HydroSHEDS](https://www.hydrosheds.org/) - Consistent hydrographic data for global applications.
+- [Japan Tea-Growing Regions Geo Data](https://github.com/carrabre/japan-tea-regions-geo-data) - Verified RFC 7946 GeoJSON, CSV, JSON, and harvest calendar for Japan's 19 tea-growing prefectures from MAFF statistics (CC BY 4.0).
 - [NASA Earth Data](https://search.earthdata.nasa.gov/search) - Search, discover, visualize, refine, and access NASA Earth Observation data in your browser with Earthdata Search.
 - [Natural Earth](https://www.naturalearthdata.com/) - Free vector and raster map data.
 - [Ookla internet speed data](https://github.com/teamookla/ookla-open-data) - Global network performance metrics. ![GitHub stars](https://img.shields.io/github/stars/teamookla/ookla-open-data?style=social)
