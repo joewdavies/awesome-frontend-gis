@@ -167,6 +167,7 @@ Restful APIs for consuming geospatial data on the fly:
 - [Address API](https://gisco-services.ec.europa.eu/addressapi/docs/) - Pan-European address data with geocoding and reverse-geocoding.
 - [API Geo](https://geo.api.gouv.fr/) - Official French geographical data API.
 - [ArcGIS location services](https://developers.arcgis.com/rest/location-based-services/) - Basemaps, Geocoding, Places, routing, and GeoEnrichment.
+- [BaroWatch](https://barowatch.com/docs) - Keyless 96-hour barometric pressure-drop velocity forecasts and elevation-calibrated readings across 1,660+ global cities.
 - [bng2latlong](https://www.getthedata.com/bng2latlong) - Converts British National Grid to latitude and longitude.
 - [breezometer](https://docs.breezometer.com/api-documentation/introduction/) - Air Quality, Weather, Pollen, and Environmental data.
 - [Country State City API](https://countrystatecity.in/) - Database of city, state, and country data.
