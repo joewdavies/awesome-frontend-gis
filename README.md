@@ -97,6 +97,7 @@ Libraries that help you analyse and process geospatial data:
 - [GeoTiff.js](https://github.com/geotiffjs/geotiff.js) - Parse TIFF files for visualization or analysis. ![GitHub stars](https://img.shields.io/github/stars/geotiffjs/geotiff.js?style=social)
 - [geotoolbox](https://github.com/neocarto/geotoolbox) - Provides several GIS operations for use with geojson properties. ![GitHub stars](https://img.shields.io/github/stars/neocarto/geotoolbox?style=social)
 - [geoviz](https://github.com/riatelab/geoviz) - A d3-compatible JavaScript library for designing thematic maps. ![GitHub stars](https://img.shields.io/github/stars/riatelab/geoviz?style=social)
+- [h3-js](https://github.com/uber/h3-js) - JavaScript version of H3, a hexagon-based geospatial indexing system. ![GitHub stars](https://img.shields.io/github/stars/uber/h3-js?style=social)
 - [JSTS](https://github.com/bjornharrtell/jsts) - JavaScript Topology Suite. ![GitHub stars](https://img.shields.io/github/stars/bjornharrtell/jsts?style=social)
 - [koop](https://github.com/koopjs/koop) - A JavaScript toolkit for connecting incompatible spatial APIs. ![GitHub stars](https://img.shields.io/github/stars/koopjs/koop?style=social)
 - [loaders.gl](https://github.com/visgl/loaders.gl) - Loaders for geospatial and 3D formats such as MVT, Shapefile, 3D Tiles, LAS/LAZ and COG. ![GitHub stars](https://img.shields.io/github/stars/visgl/loaders.gl?style=social)
