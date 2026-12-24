@@ -301,6 +301,7 @@ Plug-and-play geospatial web apps:
 - [Overpass Turbo](https://overpass-turbo.eu/) - Query OpenStreetMap with the Overpass API and view the results on a map.
 - [Peak Map](https://github.com/anvaka/peak-map) - Visualizes elevation of any area on the map with filled area charts. ![GitHub stars](https://img.shields.io/github/stars/anvaka/peak-map?style=social)
 - [Pharos AI](https://conflicts.app) - Open-source real-time intelligence dashboard for geopolitical conflict tracking with interactive DeckGL/MapLibre geospatial visualization. ([Source Code](https://github.com/Juliusolsson05/pharos-ai)) ![GitHub stars](https://img.shields.io/github/stars/Juliusolsson05/pharos-ai?style=social)
+- [Placemark](https://play.placemark.io/) - Web-based editor, converter, and visualization tool for geospatial data.
 - [Pumperly](https://github.com/GeiserX/pumperly) - Open-source fuel price comparison and EV charging route planner using MapLibre GL JS, PostGIS, Valhalla routing, and Photon geocoding. ![GitHub stars](https://img.shields.io/github/stars/GeiserX/pumperly?style=social)
 - [Shapefile Viewer & GeoJSON Converter](https://9revolution9.com/tools/geo/shp-geojson) - Open a zipped shapefile on a map and convert it to RFC 7946 GeoJSON without uploading anything.
 - [TopoExport](https://topoexport.com) - Export 2D contour lines and 3D topography using open-source datasets.
