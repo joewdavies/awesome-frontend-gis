@@ -153,6 +153,7 @@ Data available for download:
 - [NASA Earth Data](https://search.earthdata.nasa.gov/search) - Search, discover, visualize, refine, and access NASA Earth Observation data in your browser with Earthdata Search.
 - [Natural Earth](https://www.naturalearthdata.com/) - Free vector and raster map data.
 - [Ookla internet speed data](https://github.com/teamookla/ookla-open-data) - Global network performance metrics. ![GitHub stars](https://img.shields.io/github/stars/teamookla/ookla-open-data?style=social)
+- [OpenAddresses](https://openaddresses.io/) - Global collection of open address, building, and parcel data.
 - [OpenAerialMap](https://openaerialmap.org/) - Open service for accessing licensed imagery.
 - [OpenMapTiles](https://openmaptiles.org/) - Free OpenStreetMap Vector Tiles.
 - [OpenStreetMap](https://www.geofabrik.de/data/download.html) - Free, world-wide geographic data set.
