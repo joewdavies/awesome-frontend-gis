@@ -112,6 +112,7 @@ Libraries that help you analyse and process geospatial data:
 - [spl.js](https://github.com/jvail/spl.js) - Makes it possible to use SpatiaLite functionality in JavaScript. ![GitHub stars](https://img.shields.io/github/stars/jvail/spl.js?style=social)
 - [statsbreaks](https://github.com/riatelab/statsbreaks) - Split a quantitative dataset into classes for thematic mapping. ![GitHub stars](https://img.shields.io/github/stars/riatelab/statsbreaks?style=social)
 - [Supercluster](https://github.com/mapbox/supercluster) - Very fast point clustering for browsers and Node.js. ![GitHub stars](https://img.shields.io/github/stars/mapbox/supercluster?style=social)
+- [togeojson](https://github.com/placemark/togeojson) - Converts KML, GPX, and TCX to GeoJSON. ![GitHub stars](https://img.shields.io/github/stars/placemark/togeojson?style=social)
 - [topoJSON](https://github.com/topojson/topojson) - Convert GeoJSON to TopoJSON for use in D3 maps. ![GitHub stars](https://img.shields.io/github/stars/topojson/topojson?style=social)
 - [Turf.js](https://github.com/Turfjs/turf) - A JavaScript library for spatial analysis. ![GitHub stars](https://img.shields.io/github/stars/Turfjs/turf?style=social)
 
