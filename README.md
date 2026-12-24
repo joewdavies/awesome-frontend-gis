@@ -258,6 +258,7 @@ A compilation of interesting web maps:
 - [Map of every building in the United States](https://www.nytimes.com/interactive/2018/10/12/us/map-of-every-building-in-the-united-states.html) - New York Times.
 - [Map of notable people](https://tjukanovt.github.io/notable-people) - Topi Tjukanov.
 - [Map of the Roman transport network](https://orbis.stanford.edu/) - The Stanford Geospatial Network Model of the Roman World.
+- [MarineTraffic](https://www.marinetraffic.com/) - Live global map of ship positions and vessel traffic from AIS data.
 - [Movie Scene Map](https://moviescenemap.com/) - Where films and television were actually shot: 40,786 places across 192 countries, each one traced to its source.
 - [Old Maps Online](https://www.oldmapsonline.org/) - Browse historical places and search for old maps with timeline.
 - [OpenHistoricalMap](https://www.openhistoricalmap.org/) - Collaborative time-slider map of the world's historical features, built on the OpenStreetMap stack.
