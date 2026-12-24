@@ -100,6 +100,7 @@ Libraries that help you analyse and process geospatial data:
 - [JSTS](https://github.com/bjornharrtell/jsts) - JavaScript Topology Suite. ![GitHub stars](https://img.shields.io/github/stars/bjornharrtell/jsts?style=social)
 - [koop](https://github.com/koopjs/koop) - A JavaScript toolkit for connecting incompatible spatial APIs. ![GitHub stars](https://img.shields.io/github/stars/koopjs/koop?style=social)
 - [loaders.gl](https://github.com/visgl/loaders.gl) - Loaders for geospatial and 3D formats such as MVT, Shapefile, 3D Tiles, LAS/LAZ and COG. ![GitHub stars](https://img.shields.io/github/stars/visgl/loaders.gl?style=social)
+- [Mailwoman](https://github.com/sister-software/mailwoman) - Browser and Node.js neural postal-address parser and offline geocoder running via WebGPU/WebAssembly and SQLite, with a MapLibre GL JS geocoder control. ![GitHub stars](https://img.shields.io/github/stars/sister-software/mailwoman?style=social)
 - [math.gl](https://github.com/uber-web/math.gl) - JavaScript math library focused on Geospatial and 3D use cases. ![GitHub stars](https://img.shields.io/github/stars/uber-web/math.gl?style=social)
 - [PMTiles](https://github.com/protomaps/PMTiles) - Single-file tile archive format that can be read in the browser via HTTP range requests. ![GitHub stars](https://img.shields.io/github/stars/protomaps/PMTiles?style=social)
 - [Polylabel](https://github.com/mapbox/polylabel) - Finds the pole of inaccessibility of a polygon, for label placement. ![GitHub stars](https://img.shields.io/github/stars/mapbox/polylabel?style=social)
