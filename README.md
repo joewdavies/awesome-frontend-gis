@@ -285,6 +285,7 @@ A compilation of interesting web maps:
 ## 🌐 Web apps 
 Plug-and-play geospatial web apps:
 
+- [Allmaps](https://allmaps.org/) - Curate, georeference, and explore digitised historical maps from IIIF collections.
 - [bboxFinder](http://bboxfinder.com/) - Helper page for finding bbox values from a map.
 - [city roads](https://anvaka.github.io/city-roads/) - Render every single road in any city at once. ![GitHub stars](https://img.shields.io/github/stars/anvaka/city-roads?style=social)
 - [Datawrapper](https://github.com/datawrapper/datawrapper) - Create charts, maps, and tables.
