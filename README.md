@@ -269,6 +269,7 @@ A compilation of interesting web maps:
 - [MarineTraffic](https://www.marinetraffic.com/) - Live global map of ship positions and vessel traffic from AIS data.
 - [Movie Scene Map](https://moviescenemap.com/) - Where films and television were actually shot: 40,786 places across 192 countries, each one traced to its source.
 - [Old Maps Online](https://www.oldmapsonline.org/) - Browse historical places and search for old maps with timeline.
+- [Open Infrastructure Map](https://openinframap.org/) - Power, telecoms, oil, gas, and water infrastructure from OpenStreetMap.
 - [OpenHistoricalMap](https://www.openhistoricalmap.org/) - Collaborative time-slider map of the world's historical features, built on the OpenStreetMap stack.
 - [OpenRailwayMap](https://openrailwaymap.org/) - Worldwide railway infrastructure from OpenStreetMap, including tracks, signals and speeds.
 - [Our World in Data population explorer](https://ourworldindata.org/explorers/population-and-demography) - Interactive maps and charts of global population and demography.
