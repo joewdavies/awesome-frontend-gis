@@ -327,6 +327,7 @@ Icons to add to your GIS websites:
 - [Geoapify map marker playground](https://apidocs.geoapify.com/playground/icon/) - The Marker Icon API lets you create beautiful icons and use them as Map Markers.
 - [Map Icons Collection](https://mapicons.mapsmarker.com/) - A set of more than 1000 free and customizable icons to use as placemarks for your POI (Point of Interests) locations on your maps.
 - [Material Symbols](https://fonts.google.com/icons?icon.query=map) - Over 2,990 glyphs in a single font file with a wide range of design variants.
+- [Temaki](https://github.com/rapideditor/temaki) - Map icon set that expands on Maki. ![GitHub stars](https://img.shields.io/github/stars/rapideditor/temaki?style=social)
 
 ## 📺 Videos
 Videos of web mapping presentations and tutorials:
