@@ -169,7 +169,7 @@ Data available for download:
 - [USGS Earth Explorer](https://earthexplorer.usgs.gov/) - Query and order satellite images and more.
 - [World Bank](https://www.unccd.int/resources/knowledge-sharing-system/world-banks-open-data) - Free access to global development data.
 - [WorldPop](https://www.worldpop.org/) - Open access spatial demographic datasets.
-
+- [Far Out 2027 Expedition GPX & Polar/Liveaboard GeoJSON](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/polar-liveaboards-2027.html) - Free CC BY 4.0 RFC 7946 GeoJSON (26 polar expedition and global dive liveaboard sites), 8 WGS84 GPX 1.1 trek route packs (`https://farout.now/gpx`), and open JSON/CSV API (`https://farout.now/api/dataset?scope=routes`).
 
 ### Web APIs 
 Restful APIs for consuming geospatial data on the fly:
