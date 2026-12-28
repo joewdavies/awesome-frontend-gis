@@ -156,6 +156,7 @@ Data available for download:
 - [Global power plant database](https://datasets.wri.org/dataset/globalpowerplantdatabase) - Open source database of power plants.
 - [Healthcare Services in Europe](https://ec.europa.eu/eurostat/web/gisco/geodata/basic-services#Healthcare) - Locations of healthcare services in Europe.
 - [HydroSHEDS](https://www.hydrosheds.org/) - Consistent hydrographic data for global applications.
+- [Malta & Gozo Open Data](https://github.com/nexuslinkproductions/malta-gozo-open-data) - MIT-licensed RFC 7946 GeoJSON, JSON, and CSV dataset covering 35 wind-scored beaches, 14 Tallinja transit hubs, and 6 ferry routes across 10 terminals in Malta, Gozo, and Comino. ![GitHub stars](https://img.shields.io/github/stars/nexuslinkproductions/malta-gozo-open-data?style=social)
 - [NASA Earth Data](https://search.earthdata.nasa.gov/search) - Search, discover, visualize, refine, and access NASA Earth Observation data in your browser with Earthdata Search.
 - [Natural Earth](https://www.naturalearthdata.com/) - Free vector and raster map data.
 - [Ookla internet speed data](https://github.com/teamookla/ookla-open-data) - Global network performance metrics. ![GitHub stars](https://img.shields.io/github/stars/teamookla/ookla-open-data?style=social)
