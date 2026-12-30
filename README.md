@@ -276,6 +276,7 @@ A compilation of interesting web maps:
 - [Planetary Atlas](https://planetatlas.org) - Zoomable maps of 14 worlds built from open NASA, USGS, ESA and JAXA imagery, with the IAU nomenclature and 69 surface mission landing sites.
 - [Radio Garden](https://radio.garden/) - 3D Globe Radio Tuner.
 - [ShadeMap](https://shademap.app/) - Every mountain, building and tree shadow in the world simulated for any date and time.
+- [Snowvy](https://snowvy.com/map/) - Interactive 3D mountain snowpack map built on a custom WebGL2/opt-in WebGPU terrain engine with slope-by-slope modelled snow depth, hourly sun and shade, and dated snow explanations (no login; modelled context, not an avalanche forecast).
 - [Statistical Atlas](https://ec.europa.eu/statistical-atlas/viewer) - A leaflet-powered atlas showcasing Eurostat's statistics.
 - [Submarine cable map](https://www.submarinecablemap.com/) - TeleGeography.
 - [The Shapes of Rivers](https://dominicroye.github.io/shapes-of-rivers/) - 1,294 rivers over 200 km normalised to the same source and length and rotated north, with filtering by region, by Dominic Roy?.
