@@ -251,6 +251,7 @@ Some JavaScript notebooks to help you code:
 ## :world_map: Web maps 
 A compilation of interesting web maps:
 
+- [AI Power Atlas](https://amir-h-rassafi.github.io/ai-power-atlas/) - Open-data world atlas tracking the global AI build-out across 147 economies, compute campuses, energy bottlenecks, chips, models, and cited daily news, built as a static site with MapLibre GL and d3-geo.
 - [biblical-atlas](https://biblical-atlas.geiser.cloud/) - A map and a timeline of the Bible that move with a single date, from Adam to John on Patmos, with every fact linked to its source. Open-source static site built with MapLibre GL, in Spanish.
 - [CastleMap](https://thecastlemap.com/) - The world's great castles, fortresses, palaces and ruins on one night map, each with a page of its own, built from Wikidata.
 - [China Culture Literati Journeys](https://history.walkingchina.com/) - Interactive historical GIS and spatio-temporal storytelling map tracing the lifetime journeys and exile routes of classical Chinese thinkers.
