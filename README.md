@@ -289,6 +289,7 @@ Plug-and-play geospatial web apps:
 - [Allmaps](https://allmaps.org/) - Curate, georeference, and explore digitised historical maps from IIIF collections.
 - [bboxFinder](http://bboxfinder.com/) - Helper page for finding bbox values from a map.
 - [city roads](https://anvaka.github.io/city-roads/) - Render every single road in any city at once. ![GitHub stars](https://img.shields.io/github/stars/anvaka/city-roads?style=social)
+- [CoordMap](https://www.coordmap.com/) - Free web-based geospatial tools for geographic coordinate lookup, coordinate conversion, elevation queries, location mapping, and distance calculations.
 - [Datawrapper](https://github.com/datawrapper/datawrapper) - Create charts, maps, and tables.
 - [Fantasy Map Generator](https://github.com/Azgaar/Fantasy-Map-Generator) - Free web application for creating and editing fantasy maps. ![GitHub stars](https://img.shields.io/github/stars/Azgaar/Fantasy-Map-Generator?style=social)
 - [geojson.io](https://geojson.io/) - A quick, simple tool for creating, viewing, and sharing spatial data.
