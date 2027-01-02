@@ -166,6 +166,7 @@ Data available for download:
 - [Open Topography](https://opentopography.org/) - High-resolution topography data and tools.
 - [Overture Maps](https://overturemaps.org/) - Open global data for buildings, places, transportation, and boundaries.
 - [Sentinel Hub custom scripts](https://github.com/sentinel-hub/custom-scripts) - Repository of custom scripts for Sentinel Hub. ![GitHub stars](https://img.shields.io/github/stars/sentinel-hub/custom-scripts?style=social)
+- [US ZIP3 Territory Balance Benchmark](https://github.com/mapbyzip-open/us-zip3-territory-balance-benchmark) - CC-BY-4.0 US 3-digit ZIP prefix fixture dataset with Northeast leading-zero edge cases for testing browser choropleth maps. ![GitHub stars](https://img.shields.io/github/stars/mapbyzip-open/us-zip3-territory-balance-benchmark?style=social)
 - [USGS Earth Explorer](https://earthexplorer.usgs.gov/) - Query and order satellite images and more.
 - [World Bank](https://www.unccd.int/resources/knowledge-sharing-system/world-banks-open-data) - Free access to global development data.
 - [WorldPop](https://www.worldpop.org/) - Open access spatial demographic datasets.
